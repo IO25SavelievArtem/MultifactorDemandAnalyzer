@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1086925221777",
+    "project_id": "multifactrordemandanalyzer",
+    "storage_bucket": "multifactrordemandanalyzer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1086925221777:android:57714fa43c3e57c6277430",
+        "android_client_info": {
+          "package_name": "com.artemsav.multifactordemandanalyzer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0e65QijGdVY-ovDYT5UnsrDqp0SXyACY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1086925221777:android:bfed21d370384912277430",
+        "android_client_info": {
+          "package_name": "com.artemsav.multifactrordemandanalyzer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0e65QijGdVY-ovDYT5UnsrDqp0SXyACY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
